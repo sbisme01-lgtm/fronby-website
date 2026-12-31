@@ -5,9 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Third Street Garage</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:400 700;font-stretch:100% 125%;font-display:swap}
 :root{color-scheme:light;--ox:#4a0c13;--deep:#340810;--ink:#1c1416;--soft:#63575a;--line:#dedadb;--silver:#eceaeb;--red:#cf2a1e;--rose:#ecc9c9}
 *{box-sizing:border-box;min-width:0;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -67,7 +66,7 @@ form .btn{width:100%;min-height:60px;font-size:1.1rem}.fine{font-size:.9rem;colo
 .rev{text-align:center}.rev .in{max-width:900px}.rev p{color:var(--soft);font-size:1.12rem;margin-top:20px}
 .visit{background:var(--silver)}.visit .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px)}
 .visit .big{font-size:clamp(1.9rem,3.6vw,2.9rem);margin:0 0 20px}.visit address{font-style:normal;font-size:1.12rem;margin-bottom:26px}
-table{width:100%;border-collapse:collapse}td{padding:12px 0;border-bottom:1px solid #cfc8ca}td+td{text-align:right}.now td{font-weight:600;color:var(--red)}
+table{width:100%;border-collapse:collapse}td{padding:12px 0;border-bottom:1px solid #cfc8ca}td+td{text-align:right}.now td{font-weight:600;color:#b01f15}
 footer{background:var(--deep);color:#fff}footer .big{display:block;font-size:clamp(2.3rem,8vw,7rem);text-decoration:none;white-space:nowrap}footer .big:hover{color:var(--rose)}
 footer .lo{display:flex;flex-wrap:wrap;gap:8px 34px;justify-content:space-between;color:var(--rose);margin-top:44px;font-size:.94rem}
 .bar{display:none}
@@ -140,7 +139,7 @@ footer .lo{display:flex;flex-wrap:wrap;gap:8px 34px;justify-content:space-betwee
 
 <section class="band visit" id="visit"><div class="in"><div><p class="big" id="open">Open Monday to Saturday</p><address>100 Third Street, Sampletown<br>Park out front. After hours, drop your key in the box by the door.</address><a class="btn" href="#book">Book a visit</a></div><table><tbody id="hours"></tbody></table></div></section>
 </main>
-<footer class="band"><div class="in"><p>Rather talk to someone?</p><a class="big" href="tel:+15555550142">(555) 555-0142</a><div class="lo"><span>Third Street Garage, 100 Third Street, Sampletown</span><span>Example website for a made-up shop</span></div></div></footer>
+<footer class="band"><div class="in"><p>Rather talk to someone?</p><a class="big" href="tel:+15555550142">(555) 555-0142</a><div class="lo"><span>Third Street Garage, 100 Third Street, Sampletown</span><span>Example website for a made-up shop. The form sends nothing.</span><span><a href="/privacy/">Privacy</a> &nbsp; <a href="/terms/">Terms</a></span></div></div></footer>
 <div class="bar"><a class="btn" href="tel:+15555550142">Call</a><a class="btn" href="#book">Book a visit</a></div>
 <script>{
 const $=s=>document.querySelector(s),P=[
