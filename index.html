@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fronby | Websites for auto repair shops</title>
 <meta name="description" content="I build websites for independent auto repair shops and look after them. $79 a month for the first five shops. No setup fee, no contract.">
+<link rel="canonical" href="https://fronby.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fronby.com/">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="Fronby | Websites for auto repair shops">
 <meta property="og:description" content="I build your shop's website and look after it. You see it before you pay.">
 <meta property="og:image" content="https://fronby.com/example.jpg">
@@ -49,22 +53,25 @@ header nav{display:flex;gap:26px}header nav a{text-decoration:none;font-weight:5
 footer{font-size:.92rem;color:var(--soft);padding:26px 0 34px}footer .in{display:flex;flex-wrap:wrap;gap:6px 30px;justify-content:space-between}
 @media(max-width:900px){.hero{grid-template-columns:1fr}.hero .l{max-width:none;padding:34px 24px 38px}.r{min-height:470px}.ph{left:24px;bottom:-46px}.hero+section{padding-top:104px}.two,.plans,.qa dl{grid-template-columns:1fr}.flip>:first-child{order:2}}
 @media(max-width:560px){header nav .x{display:none}header nav{gap:18px}.hero .also{display:block;margin:16px 0 0}.ph{width:206px;left:16px}.r{min-height:410px}}
+@media(max-width:900px){.given .r{order:-1;min-height:0;padding:26px 0 30px}.given .ph{position:relative;left:auto;bottom:auto;width:250px;margin:0 auto}.given .hero+section,.given main>section:first-child{padding-top:56px}}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:10px 16px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body id="top">
+<a class="skip" href="#main">Skip to the page</a>
 <header><div class="in"><a class="logo" href="#top" aria-label="Fronby, top of page"><svg viewBox="0 0 238 70" aria-hidden="true"><rect x="1" y="1" width="236" height="68" rx="9" fill="#d02f1c"/><rect x="6" y="6" width="226" height="58" rx="5" fill="none" stroke="#fff" stroke-width="2.4"/><g fill="#fff"><circle cx="18" cy="35" r="3.6"/><circle cx="220" cy="35" r="3.6"/></g><text x="119" y="53.500" text-anchor="middle" font-family="Libre Franklin,Arial,sans-serif" font-weight="800" font-size="54" letter-spacing="-2" fill="#fff">Fronby</text></svg></a><nav aria-label="Main"><a class="x" href="example/">Example site</a><a href="#price">Price</a><a href="#contact">Contact</a></nav></div></header>
 <div class="hero"><div class="l">
-<h1>Websites for independent auto repair shops</h1>
+<h1 id="head">Websites for independent auto repair shops</h1>
 <p>I'll build your shop a website, keep it up to date and sort out your Google listing. It's $79 a month, and you see the site before you pay anything.</p>
 <a class="btn" href="#contact">Get in touch</a><a class="also" href="example/">Look at an example first</a>
 <div class="try"><label for="shop">See your shop's name on one</label><div><input id="shop" maxlength="32" autocomplete="organization" placeholder="Type your shop's name"><div class="dots" id="dots" role="group" aria-label="Color"></div></div></div>
 </div>
-<div class="r"><img src="lift.jpg" alt="A mechanic standing under a car on red lifts, working on it from below">
-<div class="ph" aria-hidden="true"><div><div class="bar"><span>9:41</span><span>5G</span></div><div class="nm" id="nm">Third Street Garage</div><img src="workshop.jpg" alt=""><div class="b"><b>Brakes, engines, oil changes and tires</b><div class="cl">Call the shop</div><span><i style="font-style:normal">Open today</i><i style="font-style:normal">8 AM to 5:30 PM</i></span></div></div></div></div></div>
+<div class="r"><img src="lift.webp" fetchpriority="high" alt="A mechanic standing under a car on red lifts, working on it from below">
+<div class="ph" aria-hidden="true"><div><div class="bar"><span>9:41</span><span>5G</span></div><div class="nm" id="nm">Third Street Garage</div><img src="workshop.webp" alt=""><div class="b"><b>Brakes, engines, oil changes and tires</b><div class="cl">Call the shop</div><span><i style="font-style:normal">Open today</i><i style="font-style:normal">8 AM to 5:30 PM</i></span></div></div></div></div></div>
 
-<main>
-<section class="pad"><div class="in two flip"><a href="example/"><img src="example.jpg" width="1440" height="862" alt="Example website for a made-up garage, with a car drawing and buttons for common problems"></a>
+<main id="main">
+<section class="pad"><div class="in two flip"><a href="example/"><img loading="lazy" src="example.webp" width="1440" height="862" alt="Example website for a made-up garage, with a car drawing and buttons for common problems"></a>
 <div><h2>Here's a full example</h2><p>I made this one for a garage that doesn't exist, so you can click around and see what your customers would get.</p><p>They pick what the car is doing, like squealing brakes. The site shows what it usually is and roughly what it costs, then lets them ask for a time to come in.</p><a class="btn dk" href="example/">Open the example site</a></div></div></section>
 
 <section class="pad note"><div class="in"><p>A good repair shop takes years to build. You open early, you fix things properly, you tell people the truth about their car, and you earn every one of those reviews.</p><p>Then somebody new in town needs a mechanic, can't find your website, and ends up at a chain instead. That doesn't sit right with me.</p><p>I can't fix cars the way you do. But I can make sure people see the work you've already put in. If you trust me with your shop's name, I'll look after it like it's my own.</p><p class="by">Sander, Fronby</p></div></section>
@@ -74,22 +81,25 @@ footer{font-size:.92rem;color:var(--soft);padding:26px 0 34px}footer .in{display
 <li><b>A Call button on every screen,</b> because most people would rather just call.</li>
 <li><b>Appointment requests by email,</b> with the car and the problem already written down.</li>
 <li><b>Your Google listing cleaned up,</b> with the right hours, services and photos.</li>
-<li><b>Changes when you need them.</b> New hours, new service, holiday closing. Email me and I'll do it. Up to 3 small changes a month are included.</li></ul></div>
-<img class="wide" loading="lazy" src="hands.jpg" alt="A mechanic's hands fitting a part under a car"></div></section>
+<li><b>Changes when you need them.</b> New hours, new service, holiday closing. Email me and it's done within 2 working days. Up to 3 small changes a month are included, and fixing a mistake of mine doesn't count.</li>
+<li><b>Your own web address,</b> in your shop's name. I pay for it while you're with me.</li></ul></div>
+<img class="wide" loading="lazy" src="hands.webp" alt="A mechanic's hands fitting a part under a car"></div></section>
 
-<section class="pad grey how"><div class="in two flip"><img class="wide" loading="lazy" src="workshop.jpg" alt="A small workshop with a car lift, tires and a workbench"><div><h2>How it works</h2><ol>
-<li>You email me your shop's name, your hours and what you work on. Phone photos are fine.</li><li>I build the site and send you a private link.</li><li>You tell me what's wrong with it, and I fix it.</li><li>When you're happy, you pay the first month and it goes live.</li></ol><p>If you don't like it, you don't pay. That's the end of it.</p></div></div></section>
+<section class="pad grey how"><div class="in two flip"><img class="wide" loading="lazy" src="workshop.webp" alt="A small workshop with a car lift, tires and a workbench"><div><h2>How it works</h2><ol>
+<li>You email me your shop's name, your hours and what you work on. Phone photos are fine.</li><li>I build the site and send you a private link, within 5 working days after I have your answers.</li><li>You tell me what's wrong with it, and I fix it.</li><li>When you're happy, you pay the first month and it goes live.</li></ol><p>If you don't like it, you don't pay. That's the end of it.</p></div></div></section>
 
 <section class="pad price" id="price"><div class="in"><div class="hd"><h2>What it costs</h2><p>I'm new, and I need a few shops willing to go first. That's why the first five pay less, and why their price stays the same for as long as they stay.</p></div>
-<div class="plans"><div class="plan first"><h3>First five shops</h3><div class="n">$79 <small>a month</small></div><p>No setup fee. No contract, so you can cancel any month.</p><a class="btn" href="#contact">Ask for a spot</a></div><div class="plan"><h3>After that</h3><div class="n">$99 <small>a month</small></div><p>Plus $199 once to set it up. Still no contract.</p></div></div></div></section>
+<div class="plans"><div class="plan first"><h3>First five shops</h3><div class="n">$79 <small>a month</small></div><p>No setup fee. No contract, so you can cancel any month.</p><a class="btn" href="#contact">Ask for a spot</a></div><div class="plan"><h3>After that</h3><div class="n">$99 <small>a month</small></div><p>Plus $199 once to set it up, paid with your first month after you've approved the site. Still no contract.</p></div></div></div></section>
 
 <section class="pad qa"><div class="in"><h2>Questions you might have</h2><dl>
 <div><dt>Will this put me first on Google?</dt><dd>I can't promise that, and nobody else honestly can. I can make sure your details are right and that people who find you can call you easily.</dd></div>
 <div><dt>Who else have you done this for?</dt><dd>You'd be one of the first. That's the reason for the lower price, and for showing you the site before you pay.</dd></div>
-<div><dt>Do I own it?</dt><dd>You own your web address, your words and your photos. If you leave, I'll help you move them.</dd></div>
-<div><dt>I already have a website. Is it worth changing?</dt><dd>Maybe not. Send me the address and I'll tell you what I'd fix, even if the answer is nothing.</dd></div></dl></div></section>
+<div><dt>Do I own it?</dt><dd>You own your web address, your words and your photos. The design stays mine.</dd></div>
+<div><dt>What if I want to stop?</dt><dd>Email me and you won't be charged again. The site stays up until the end of the month you've paid for, and I'll help you move your web address, words and photos within 14 days.</dd></div>
+<div><dt>How do I pay?</dt><dd>Once a month, from your bank account or by card. Nothing before you've seen your site and said yes to it.</dd></div>
+<div><dt>I already have a website. Is it worth changing?</dt><dd>Maybe not. Send me the address and I'll tell you what I'd fix, even if the answer is nothing. That's free.</dd></div></dl></div></section>
 
-<section class="pad hello" id="contact"><div class="in"><div><h2>Email me about your shop</h2><p>Just your shop's name and town is enough to start. I read every email myself.</p></div><div><a class="em" id="em" href="mailto:fronbyhq@gmail.com?subject=Website%20for%20my%20shop">fronbyhq@gmail.com</a><button class="btn dk" id="copy" type="button">Copy the address</button></div></div></section>
+<section class="pad hello" id="contact"><div class="in"><div><h2>Email me about your shop</h2><p>Just your shop's name and town is enough to start.</p></div><div><a class="em" id="em" href="mailto:fronbyhq@gmail.com?subject=Website%20for%20my%20shop">fronbyhq@gmail.com</a><button class="btn dk" id="copy" type="button">Copy the address</button></div></div></section>
 </main>
 <footer><div class="in"><span>Fronby, websites for local businesses</span><span>Workshop photos are from Unsplash photographers, not customers.</span></div></footer>
 <script>{
@@ -97,7 +107,7 @@ const $=s=>document.querySelector(s),C=[['#d02f1c','Red'],['#1a56c4','Blue'],['#
 $('#dots').innerHTML=C.map((c,i)=>`<button type="button" data-c="${i}" aria-label="${c[1]}" aria-pressed="${!i}" style="background:${c[0]}"></button>`).join('');
 $('#dots').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.documentElement.style.setProperty('--c',C[b.dataset.c][0]);document.querySelectorAll('#dots button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
 const show=v=>{const n=v.trim().slice(0,32);$('#nm').textContent=n||'Third Street Garage';$('#em').href='mailto:fronbyhq@gmail.com?subject='+encodeURIComponent('Website for '+(n||'my shop'))};
-const given=new URLSearchParams(location.search).get('shop');if(given){$('#shop').value=given.slice(0,32);show(given)}
+const given=new URLSearchParams(location.search).get('shop');if(given&&given.trim()){const n=given.trim().slice(0,32);$('#shop').value=n;show(n);$('#head').textContent='A quick look at a website for '+n;document.body.classList.add('given')}
 $('#shop').addEventListener('input',e=>show(e.target.value));
 $('#copy').addEventListener('click',async()=>{const b=$('#copy');try{await navigator.clipboard.writeText('fronbyhq@gmail.com');b.textContent='Copied'}catch{b.textContent='Select the address above'}setTimeout(()=>b.textContent='Copy the address',2500)});
 }</script>
