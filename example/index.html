@@ -44,16 +44,16 @@ h1{font-size:clamp(2.5rem,5vw,4.5rem)}@media(min-width:981px){h1{white-space:now
 .sum{border-top:1px solid #c9c2c4}.sum div{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid #c9c2c4}.sum dt{color:var(--soft)}.sum dd{margin:0;font-weight:600;text-align:right}
 form{background:#fff;border-radius:22px;padding:clamp(24px,3.4vw,44px);display:grid;gap:30px}
 fieldset{border:0;padding:0}legend,label span{font-weight:600;font-size:1.06rem;margin-bottom:12px;display:block;padding:0}
-.days{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.times{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.times{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .pick{min-height:76px;border:1.5px solid #cfc8ca;border-radius:14px;line-height:1.25;padding:8px 4px;transition:border-color .2s}.pick b{display:block;font-size:1.28rem;font-weight:600}.pick small{font-size:.86rem;color:var(--soft)}
-.times .pick{min-height:58px}.pick:hover{border-color:var(--ink)}.pick[aria-pressed=true]{background:var(--ox);border-color:var(--ox);color:#fff}.pick[aria-pressed=true] small{color:var(--rose)}
+.times .pick{min-height:48px;white-space:nowrap}.pick:hover{border-color:var(--ink)}.pick[aria-pressed=true]{background:var(--ox);border-color:var(--ox);color:#fff}.pick[aria-pressed=true] small{color:var(--rose)}
 .who{display:grid;grid-template-columns:1fr 1fr;gap:16px}label span{margin-bottom:8px}
 input{width:100%;min-height:54px;border:1.5px solid #97898c;border-radius:12px;padding:0 16px;background:#fff}
 form .btn{width:100%;min-height:60px;font-size:1.1rem}.fine{font-size:.9rem;color:var(--soft);text-align:center;margin-top:-14px}
 .done{background:#fff;border-radius:22px;padding:clamp(28px,4vw,54px)}.done h3{font-size:2rem;margin-bottom:14px}.done p{margin-bottom:24px;color:var(--soft)}
 /* approval */
 .trust .in{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,7vw,110px);align-items:center}
-.trust ul{list-style:none;padding:0;margin-top:34px}.trust li{padding:20px 0;border-top:1px solid var(--line);color:var(--soft)}.trust li b{display:block;color:var(--ink);font-size:1.18rem;font-weight:600;font-stretch:110%}
+.trust .lead{color:var(--soft);margin-top:18px;font-size:1.1rem}.trust ul{list-style:none;padding:0;margin-top:34px}.trust li{padding:20px 0;border-top:1px solid var(--line);color:var(--soft)}.trust li b{display:block;color:var(--ink);font-size:1.18rem;font-weight:600;font-stretch:110%}
 .phone{justify-self:center;width:min(100%,370px);background:#171113;border-radius:46px;padding:12px;box-shadow:0 30px 60px -24px rgba(52,8,16,.55)}
 .scr{background:#f5f2f3;border-radius:35px;overflow:hidden;padding-bottom:20px}.scr>p{padding:20px 22px 12px;font-weight:600}.scr svg{display:block;width:100%}
 .scr dl{padding:14px 22px 4px}.scr dl div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.95rem}.scr dd{margin:0;font-weight:600}.scr .tot{border:0;font-size:1.2rem}
@@ -72,7 +72,7 @@ footer .lo{display:flex;flex-wrap:wrap;gap:8px 34px;justify-content:space-betwee
 .bar{display:none}
 @media(max-width:980px){header nav{display:none}.top,.book .in,.trust .in,.visit .in{grid-template-columns:1fr}.tell{grid-template-columns:1fr 1fr}.tell>div:first-child,.tell .btn{grid-column:1/-1}}
 @media(max-width:640px){header .btn{display:none}header .in{gap:12px;min-height:64px}.logo{font-size:1.02rem}.tel{font-size:.96rem}.top{gap:12px}.car{width:calc(100% + 40px);max-width:none;margin-left:-20px}.ask{display:grid;grid-template-columns:1fr 1fr;gap:9px}.ask button{padding:6px 10px;line-height:1.2}.tell{padding:22px;gap:14px 20px}.tell dd{font-size:1.12rem}
- .days{grid-template-columns:repeat(5,1fr);gap:6px}.pick b{font-size:1.1rem}.pick small{font-size:.78rem}.who{grid-template-columns:1fr}.row{grid-template-columns:1fr auto}.row span{grid-column:1/-1;grid-row:2}.row svg{display:none}
+ .days{grid-template-columns:repeat(5,1fr);gap:6px}.times{grid-template-columns:repeat(3,1fr)}.pick b{font-size:1.1rem}.pick small{font-size:.78rem}.who{grid-template-columns:1fr}.row{grid-template-columns:1fr auto}.row span{grid-column:1/-1;grid-row:2}.row svg{display:none}
  .bar{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;position:fixed;inset:auto 0 0;z-index:8;background:#fff;border-top:1px solid var(--line);padding:10px 16px max(10px,env(safe-area-inset-bottom))}.bar .btn{padding:0 10px;min-height:50px}.bar .btn:first-child{background:var(--silver);color:var(--ink)}footer{padding-bottom:120px!important}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -127,6 +127,7 @@ footer .lo{display:flex;flex-wrap:wrap;gap:8px 34px;justify-content:space-betwee
 <button class="btn" id="go" type="submit" disabled>Choose a day and time</button><p class="fine">Nothing to pay now. You approve the price before any work starts.</p></form></div></section>
 
 <section class="band trust" id="approve"><div class="in"><div><h2>You see it before you pay for it.</h2>
+<p class="lead">An optional extra for shops that want it. It is not part of the standard website yet.</p>
 <ul><li><b>A photo of the problem</b>We show you the worn part on your own car, in plain words.</li><li><b>One clear price</b>Parts, labor and tax together. If anything changes, we ask first.</li><li><b>Your answer, from your phone</b>Approve it, or say not now. There's no pressure either way.</li></ul></div>
 <div class="phone"><div class="scr"><p>Your front brake pads are worn</p>
 <svg viewBox="0 0 346 190" role="img" aria-label="Drawing comparing a worn brake pad with a new one"><path fill="#dcd3d5" d="M0 0h346v190H0z"/><path fill="#c6babd" d="M0 140h346v50H0z"/><g fill="#5a4c50"><path d="M46 44h22v104H46zM204 44h22v104h-22z"/></g><path fill="#cf2a1e" d="M68 50h9v92h-9z"/><path fill="#8c7d81" d="M226 50h40v92h-40z"/><path fill="#3b2f32" d="M46 148h31l10 7H56zM204 148h62l10 7h-62z"/><g font-family="Archivo,Arial" font-size="15" font-weight="600" fill="#1c1416"><text x="92" y="92">Yours</text><text x="92" y="112" font-weight="400">2 mm left</text><text x="280" y="92">New</text><text x="280" y="112" font-weight="400">11 mm</text></g></svg>
@@ -157,8 +158,9 @@ $('#rows').innerHTML=P.map((p,i)=>`<button class="row" type="button" data-i="${i
 /* the next five working days and their hours */
 const H=[null,[8,17.5],[8,17.5],[8,17.5],[8,17.5],[8,17.5],[9,13]],clock=h=>`${Math.floor(h)%12||12}${h%1?':30':''} ${h<12?'AM':'PM'}`,now=new Date(),D=[];
 for(let i=1;D.length<5;i++){const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);if(H[d.getDay()]&&!(d.getMonth()===0&&d.getDate()===1))D.push(d)}
-const f=(d,o)=>d.toLocaleDateString('en-US',o),T=['8 AM','10 AM','1 PM'],satT=['9 AM','10 AM','11 AM'];
-const slots=()=>day!==null&&D[day].getDay()===6?satT:T;
+const f=(d,o)=>d.toLocaleDateString('en-US',o);
+/* every half hour while the shop is open, the last one half an hour before closing */
+const slots=()=>{const h=H[day===null?1:D[day].getDay()],t=[];for(let x=h[0];x<=h[1]-.5;x+=.5)t.push(clock(x));return t};
 function draw(){
  const p=P[pick];$('#car').classList.toggle('x',!!p);document.querySelectorAll('.part').forEach(e=>e.classList.toggle('on',!!p&&e.dataset.p===p[0]));
  document.querySelectorAll('#ask button').forEach((b,i)=>b.setAttribute('aria-pressed',i===pick));
@@ -172,7 +174,7 @@ function draw(){
 }
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const s=b.dataset;
  if(s.i!==undefined){const i=+s.i;pick=pick===i&&s.book===undefined?null:i;draw();if(s.book!==undefined)$('#book').scrollIntoView()}
- else if(s.d!==undefined){day=+s.d;draw();document.querySelector(`[data-d="${day}"]`).focus({preventScroll:true})}
+ else if(s.d!==undefined){const was=time===null?null:slots()[time];day=+s.d;time=slots().indexOf(was);if(time<0)time=null;draw();document.querySelector(`[data-d="${day}"]`).focus({preventScroll:true})}
  else if(s.t!==undefined){time=+s.t;draw();document.querySelector(`[data-t="${time}"]`).focus({preventScroll:true})}
  else if(s.say)$('#said').textContent=s.say});
 $('#form').addEventListener('submit',e=>{e.preventDefault();const n=$('#nm').value.trim().split(' ')[0],d=document.createElement('div');d.className='done';d.tabIndex=-1;
